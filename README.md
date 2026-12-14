@@ -1,14 +1,32 @@
 # 微信朋友圈监控助手｜自动截图、好友动态追踪、评论监控
 
-在 Windows 上使用本地 OCR 识别微信朋友圈窗口中的动态。可以按好友保存新动态和评论更新的截图，在窗口中浏览记录或从托盘停止监控。本项目与微信官方无关。
+[English](README.en.md) · [版本说明与校验值](https://github.com/husjhdh/wechat-moments-watcher/releases/latest) · [MIT 许可证](LICENSE)
 
-## Windows 快速开始
+在 Windows 上自动保存微信朋友圈截图。把好友备注加入名单后，程序会在本机用 OCR 识别新动态和评论数的增加，按好友分文件夹保存。支持托盘运行，无需安装 Python。
 
-1. 在仓库右侧的 **Releases** 下载 `MomentsWatcher-windows-x64.zip`，解压到有写入权限的空文件夹。程序未做代码签名，运行前可核对发布页的 SHA-256，或按下方步骤自行构建。
-2. 登录 Windows 桌面版微信，打开中文界面的“朋友圈”，优先使用独立窗口。请先确保页面能正常刷新。
-3. 双击 `MomentsWatcher.exe`，在“设置”中按朋友圈实际显示的名字或备注逐个添加好友。首次启动名单为空，自动监控关闭，默认每分钟检查一次。
-4. 点击“开始监控”，在“运行日志”中查看结果。首次成功检查只登记已有动态。从下一轮开始，程序按好友保存新动态或评论增加时的截图。
-5. 点击“停止监控”可暂停。默认关闭窗口会缩到系统托盘，需要结束进程时请从托盘菜单退出。
+<a href="https://github.com/husjhdh/wechat-moments-watcher/releases/latest/download/MomentsWatcher-windows-x64.zip"><img src="download.svg" width="244" height="46" alt="Download Windows x64 ZIP"/></a>
+
+**[下载 Windows 64 位免安装版](https://github.com/husjhdh/wechat-moments-watcher/releases/latest/download/MomentsWatcher-windows-x64.zip)** · 适用于中文界面的电脑版微信
+
+![截图列表按好友区分新动态和评论更新](gallery.png)
+
+*图中昵称、动态、评论和路径均为演示数据。本项目与微信官方无关。*
+
+## 第一次使用
+
+1. **解压并打开。** 将 ZIP 解压到可写的空文件夹，运行 `MomentsWatcher.exe`。程序未签名，建议先核对[发布页](https://github.com/husjhdh/wechat-moments-watcher/releases/latest)的 SHA-256。
+2. **设置好友。** 登录电脑版微信，打开朋友圈，优先使用独立窗口。在工具的「设置」中输入朋友圈显示的名字，有备注就填备注，然后点击「添加好友」。检查间隔可设为 1 到 60 分钟，默认 1 分钟。
+3. **开始监控。** 点击「开始监控」。首次成功检查只登记已有动态，所以列表可能暂时为空。之后的新截图可按好友筛选，单击查看大图，右键定位文件。
+4. **暂停或退出。** 点击「停止监控」暂停。默认关闭窗口会缩到托盘，需要结束程序时，请从托盘菜单退出。
+
+<details>
+<summary>查看设置界面和检查间隔示例</summary>
+
+![好友名单、三分钟检查间隔与托盘选项示例](settings.png)
+
+首次启动时名单为空，自动监控关闭。示例中已添加三位虚构好友，并将检查间隔设为 3 分钟。
+
+</details>
 
 ## 工作方式与局限
 
@@ -55,3 +73,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install pyinstaller==6.22.3
 .\.venv\Scripts\python.exe build_exe.py
 ```
+
+## 许可证
+
+本项目源码采用 [MIT 许可证](LICENSE)。随 Windows 版附带的第三方库和 OCR 模型适用各自的许可条款。

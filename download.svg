@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="46" viewBox="0 0 244 46" role="img" aria-label="Download Windows x64 ZIP">
+  <rect width="244" height="46" rx="9" fill="#00725e"/>
+  <path d="M24 12v15m-6-6 6 6 6-6M15 28v5h18v-5" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 9v28" stroke="#70b4a6"/>
+  <g fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+    <text x="48" y="29">Windows x64</text>
+    <text x="199" y="29">ZIP</text>
+  </g>
+</svg>
