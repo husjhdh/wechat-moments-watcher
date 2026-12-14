@@ -1,0 +1,9 @@
+# 只允许提交项目文件，默认忽略运行数据与本地构建产物。
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/build_exe.py
+!/moments_app.py
+!/wechat_moments_watcher.py
+!/test_watcher.py
