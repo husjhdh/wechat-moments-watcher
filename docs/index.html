@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="5_sr9FYt1JZTROKpWUUtcnhtgDaAnvcVIE8OA5krwhA">
+<title>微信朋友圈监控助手｜Windows 自动截图与评论更新记录</title>
+<meta name="description" content="微信朋友圈监控助手是一款免费开源的 Windows 工具。按好友备注自动保存新动态截图，在本机用 OCR 识别评论数增加。提供免安装版下载、设置教程与常见问题解答。">
+<link rel="canonical" href="https://husjhdh.github.io/wechat-moments-watcher/">
+<meta name="theme-color" content="#fafbf6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="微信朋友圈监控助手 · WeChat Moments Watcher">
+<meta property="og:description" content="在 Windows 上按好友保存新动态和评论更新截图。免费开源，本地 OCR 识别。">
+<meta property="og:url" content="https://husjhdh.github.io/wechat-moments-watcher/">
+<meta property="og:image" content="https://husjhdh.github.io/wechat-moments-watcher/cover.jpg">
+<meta property="og:image:alt" content="微信朋友圈监控助手，自动截图、评论更新、本地 OCR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "微信朋友圈监控助手",
+  "alternateName": "WeChat Moments Watcher",
+  "url": "https://husjhdh.github.io/wechat-moments-watcher/",
+  "operatingSystem": "Windows x64",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "zh-CN",
+  "description": "按好友保存微信朋友圈新动态截图，使用本地 OCR 检查评论数是否增加。",
+  "downloadUrl": "https://github.com/husjhdh/wechat-moments-watcher/releases/latest/download/MomentsWatcher-windows-x64.zip",
+  "screenshot": "https://husjhdh.github.io/wechat-moments-watcher/gallery.png",
+  "image": "https://husjhdh.github.io/wechat-moments-watcher/cover.jpg",
+  "offers": {"@type":"Offer","price":"0","priceCurrency":"CNY"}
+}
+</script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="主导航">
+<a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">朋友圈监控助手</a>
+<a href="#guide">使用教程</a><a href="#faq">常见问题</a><a href="https://github.com/husjhdh/wechat-moments-watcher">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="wrap hero">
+<div>
+<p class="eyebrow" lang="en">WeChat Moments Watcher</p>
+<h1>微信朋友圈监控助手</h1>
+<p class="lead">在 Windows 上自动截取好友的新动态。评论数增加时，助手会再保存一张截图，方便你按好友回看。</p>
+<div class="actions"><a class="primary" href="https://github.com/husjhdh/wechat-moments-watcher/releases/latest/download/MomentsWatcher-windows-x64.zip"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>下载 Windows 免安装版</a>
+<a href="https://github.com/husjhdh/wechat-moments-watcher/releases/latest">版本与校验值 ↗</a></div>
+<p class="note">免费开源　·　64 位 Windows　·　电脑版微信中文界面</p>
+</div>
+<div class="art" aria-hidden="true"></div>
+</section>
+<section class="wrap preview" aria-label="截图列表预览">
+<figure><a href="gallery.png"><img src="gallery.png" width="1269" height="566" alt="按好友筛选的朋友圈截图列表，分别标记新动态与评论更新"></a>
+<figcaption>单击截图查看大图，右键定位本地文件。图中昵称和内容均为虚构示例。</figcaption></figure>
+</section>
+<section class="wrap guide" id="guide">
+<div><p class="eyebrow">使用教程</p><h2>如何自动保存朋友圈截图？</h2>
+<ol>
+<li><h3>解压并打开</h3>先在发布页核对 ZIP 的 SHA-256 校验值。将文件解压到可写的空文件夹，运行 <code>MomentsWatcher.exe</code>。程序未签名，无需另装 Python。</li>
+<li><h3>添加好友备注</h3>登录电脑版微信，打开朋友圈，建议使用独立窗口。在助手的「设置」中输入朋友圈显示的名字，有备注就填备注，再点「添加好友」。</li>
+<li><h3>选择间隔，开始监控</h3>检查间隔可设为 1 到 60 分钟，默认每分钟一次。点击「开始监控」后，首次成功检查只登记已有动态，后续有更新时才保存截图。</li>
+</ol></div>
+<figure><a href="settings.png"><img loading="lazy" src="settings.png" width="1269" height="785" alt="设置好友名单、检查间隔和关闭窗口后缩到托盘的选项"></a><figcaption>设置示例 · 每 3 分钟检查一次</figcaption></figure>
+</section>
+<section class="wrap faq" id="faq">
+<div><p class="eyebrow">常见问题</p><h2>使用前了解这些细节</h2></div>
+<div>
+<details open><summary>评论更新是怎么识别的？</summary><p>助手截取微信窗口，用 RapidOCR 在本机识别可见文字，比较评论数是否增加。如果评论数没有变化，或微信尚未加载出内容，就可能漏检。窗口缩放和相似昵称也会影响识别结果。</p></details>
+<details><summary>截图保存在哪里？会上传吗？</summary><p>截图保存在程序目录的 <code>moments_shots/</code> 中，按好友分文件夹存放。助手不提供云同步。设置、日志和截图都可能包含个人信息，请仅保存有权留存的内容，分享软件时只转发原始发布包。</p></details>
+<details><summary>使用时会影响电脑操作吗？</summary><p>助手会向微信窗口发送滚动和点击消息。正在操作微信或全屏使用其他应用时，助手可能跳过检查。微信仍可能切到前台，监控期间电脑也不会自动睡眠。</p></details>
+<details><summary>关掉窗口后，怎样停止监控？</summary><p>关闭窗口默认会缩到系统托盘。打开助手并点击「停止监控」即可暂停，如需完全结束程序，请从托盘菜单退出。</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><span>独立开源项目，与微信官方无关。</span>
+<a href="https://github.com/husjhdh/wechat-moments-watcher/blob/main/LICENSE">MIT 源码许可</a>
+<a lang="en" href="https://github.com/husjhdh/wechat-moments-watcher/blob/main/README.en.md">English guide ↗</a></div></footer>
+</body></html>
